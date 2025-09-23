@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - FRAYSA</title> 
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; }
+        .navbar { transition: top 0.3s ease-in-out; }
+        .navbar-hidden { top: -100px; }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <header id="navbar" class="bg-white shadow-md sticky top-0 z-50 navbar">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center">
+                <img src="logo-fraysa.png" alt="Logo de FRAYSA" class="h-10">
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-600 hover:text-blue-800">Inicio</a>
+                <a href="nosotros.html" class="text-gray-600 hover:text-blue-800">Nosotros</a>
+                <a href="servicios.html" class="text-gray-600 hover:text-blue-800">Servicios</a>
+                <a href="contacto.html" class="text-gray-600 hover:text-blue-800">Contacto</a>
+            </div>
+            <a href="https://fraysa-portal.onrender.com/" class="hidden md:block bg-blue-800 text-white px-4 py-2 rounded-md hover:bg-blue-900">
+                Portal de Empleados
+            </a>
+            <button class="md:hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" /></svg>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="relative h-[50vh]">
+            <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=2940&auto=format&fit=crop');"></div>
+            <div class="absolute inset-0 bg-blue-900 bg-opacity-60 flex items-center justify-center">
+                <h1 class="text-5xl font-bold text-white text-center">Nuestros Servicios</h1>
+            </div>
+        </section>
+
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-16">
+
+                    <div>
+                        <h3 class="text-3xl font-bold text-blue-800 mb-4 border-b-2 border-blue-200 pb-2">INGENIERÍA DE PROYECTOS</h3>
+                        <ul class="list-disc list-inside space-y-2 text-lg text-gray-700">
+                            <li>Documentación de Planes de Explotación</li>
+                            <li>Dictamen y/o evaluación de proyectos</li>
+                            <li>Ingeniería de diseño</li>
+                            <li>Ingeniería de procesos</li>
+                            <li>Ingeniería conceptual, básica y de detalle</li>
+                            <li>Estudios de caracterización de yacimientos</li>
+                            <li>Estudios de Sistemas de Administración Ambiental</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-3xl font-bold text-blue-800 mb-4 border-b-2 border-blue-200 pb-2">INGENIERÍA, PROCURA Y CONSTRUCCIÓN</h3>
+                        <ul class="list-disc list-inside space-y-2 text-lg text-gray-700">
+                            <li>Obra civil</li>
+                            <li>Obra eléctrica</li>
+                            <li>Obra electromecánica</li>
+                            <li>Soldadura</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-3xl font-bold text-blue-800 mb-4 border-b-2 border-blue-200 pb-2">INGENIERÍA DE YACIMIENTOS</h3>
+                        <ul class="list-disc list-inside space-y-2 text-lg text-gray-700">
+                            <li>Administración de yacimientos y Campos Petroleros</li>
+                            <li>Estudios de caracterización de yacimientos</li>
+                            <li>Estudios de recuperación secundaria y mejorada</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-3xl font-bold text-blue-800 mb-4 border-b-2 border-blue-200 pb-2">POZOS, EQUIPOS Y SISTEMAS</h3>
+                        <ul class="list-disc list-inside space-y-2 text-lg text-gray-700">
+                            <li>Diagnostico de pozos para proponer tratamientos, estimulación, reparaciones mayores y conversión de sistema artificial</li>
+                            <li>Adquisición, instalación, mantenimiento y reparación de unidades superficiales, bombas de barril e inserción</li>
+                            <li>Mantenimiento preventivo, correctivo y reparación de motores</li>
+                            <li>Adquisición, instalación y optimización de unidades de bombeo mecánico</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-3xl font-bold text-blue-800 mb-4 border-b-2 border-blue-200 pb-2">INFRAESTRUCTURA SUPERFICIAL</h3>
+                        <ul class="list-disc list-inside space-y-2 text-lg text-gray-700">
+                            <li>Optimización de instalaciones de producción petrolera</li>
+                            <li>Diagramas de procesos y DTI’S</li>
+                            <li>Manejo y disposición final de agua congénita</li>
+                            <li>Simulación de procesos</li>
+                            <li>Equipo para secado de gas natural en redes de bombeo neumático</li>
+                            <li>Estudios y proyectos para el aprovechamiento del gas</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        
+        <section class="bg-blue-800 text-white">
+            <div class="container mx-auto px-6 py-20 text-center">
+                <h2 class="text-4xl font-bold mb-4">¿Interesado en Nuestros Servicios?</h2>
+                <p class="text-xl mb-8">Contáctanos para discutir cómo podemos ayudarte a alcanzar tus objetivos.</p>
+                <a href="contacto.html" class="bg-white text-blue-800 font-bold py-3 px-8 rounded-lg hover:bg-gray-200">Hablemos</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 FRAYSA. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        let lastScrollTop = 0;
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', function() {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            if (scrollTop > lastScrollTop) {
+                navbar.classList.add('navbar-hidden');
+            } else {
+                navbar.classList.remove('navbar-hidden');
+            }
+            lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+        });
+    </script>
+    <script>
+        // Lógica para resaltar el enlace activo en el menú
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+            const navLinks = document.querySelectorAll('header .hidden.md\\:flex a');
+
+            navLinks.forEach(link => {
+                const linkPage = link.getAttribute('href').split('/').pop();
+                
+                // Si el enlace corresponde a la página actual
+                if (linkPage === currentPage) {
+                    link.classList.add('text-blue-900', 'font-bold'); // Añade estilos de "activo"
+                    link.classList.remove('text-gray-600', 'hover:text-blue-800'); // Quita estilos por defecto
+                }
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nosotros - FRAYSA</title> 
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; }
+        .navbar { transition: top 0.3s ease-in-out; }
+        .navbar-hidden { top: -100px; }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <header id="navbar" class="bg-white shadow-md sticky top-0 z-50 navbar">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center">
+                <img src="logo-fraysa.png" alt="Logo de FRAYSA" class="h-10">
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-600 hover:text-blue-800">Inicio</a>
+                <a href="nosotros.html" class="text-gray-600 hover:text-blue-800">Nosotros</a>
+                <a href="servicios.html" class="text-gray-600 hover:text-blue-800">Servicios</a>
+                <a href="contacto.html" class="text-gray-600 hover:text-blue-800">Contacto</a>
+            </div>
+            <a href="https://fraysa-portal.onrender.com/" class="hidden md:block bg-blue-800 text-white px-4 py-2 rounded-md hover:bg-blue-900">
+                Portal de Empleados
+            </a>
+            <button class="md:hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" /></svg>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="relative h-[60vh]">
+            <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('img_nosotros.jpg');"></div>
+
+            <div class="absolute inset-0 bg-blue-900 bg-opacity-60 flex items-center justify-center">
+                <h1 class="text-3xl font-bold text-white text-center">Somos una empresa especializada en Ingeniería de procesos y consultoría al servicio de la industria del petróleo y la construcción. 
+Ofrecemos servicios de consultoría y asistencia técnica en las áreas de geociencias, yacimientos, producción, operación, ingeniería civil, mantenimiento, seguridad industrial y protección ambiental; así como capacitación, diplomados, talleres y cursos.</h1>
+            </div>
+        </section>
+
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6 text-center max-w-4xl">
+                <h2 class="text-4xl font-bold text-blue-900 mb-4">Misión</h2>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    Ofrecer servicios técnicos integrales de Ingeniería en instalaciones de producción de hidrocarburos, con enfoque de optimización e innovación para la aplicación de nuevas tecnologías, que permitan cumplir con los estándares internacionales de operación, seguridad, calidad, protección ambiental y responsabilidad social.
+                </p>
+            </div>
+        </section>
+
+        <section class="py-20">
+            <div class="container mx-auto px-6 text-center max-w-4xl">
+                <h2 class="text-4xl font-bold text-blue-900 mb-12 text-center">Visión</h2>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    Consolidarnos como empresa internacional, generadora de fuentes de empleo; por ende, competitiva en el manejo de la producción de aceite, gas y agua de manera integral a través de la implementación de nuevas tecnologías y total apego a la normatividad vigente.
+                </p>
+            </div>
+        </section>
+        
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-blue-900 mb-12 text-center">Valores Fundamentales</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                    
+                    <div class="flex flex-col items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5" class="w-16 h-16 text-blue-600 mb-4"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342M6.75 15a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm0 0v-3.675A55.378 55.378 0 0 1 12 8.443m-7.007 11.55A5.981 5.981 0 0 0 6.75 15.75v-1.5" /></svg>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Competitividad</h3>
+                    </div>
+
+                    <div class="flex flex-col items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-16 h-16 text-blue-600 mb-4">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M6.633 10.25c.806 0 1.533-.446 2.031-1.08a9.041 9.041 0 0 1 2.861-2.4c.723-.384 1.35-.956 1.653-1.715a4.498 4.498 0 0 0 .322-1.672V2.75a.75.75 0 0 1 .75-.75 2.25 2.25 0 0 1 2.25 2.25c0 1.152-.26 2.243-.723 3.218-.266.558.107 1.282.725 1.282m0 0h3.126c1.026 0 1.945.694 2.054 1.715.045.422.068.85.068 1.285a11.95 11.95 0 0 1-2.649 7.521c-.388.482-.987.729-1.605.729H13.48c-.483 0-.964-.078-1.423-.23l-3.114-1.04a4.501 4.501 0 0 0-1.423-.23H5.904m10.598-9.75H14.25M5.904 18.5c.083.205.173.405.27.602.197.4-.078.898-.523.898h-.908c-.889 0-1.713-.518-1.972-1.368a12 12 0 0 1-.521-3.507c0-1.553.295-3.036.831-4.398C3.387 9.953 4.167 9.5 5 9.5h1.053c.472 0 .745.556.5.96a8.958 8.958 0 0 0-1.302 4.665c0 1.194.232 2.333.654 3.375Z" />
+                        </svg>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Confianza</h3>
+                    </div>
+
+                    <div class="flex flex-col items-center">
+                        <svg class="w-16 h-16 text-blue-600 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.104 0 2-.896 2-2s-.896-2-2-2-2 .896-2 2 .896 2 2 2zM12 14c-1.104 0-2 .896-2 2s.896 2 2 2 2-.896 2-2-.896-2-2-2zm-2 6h4"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v6m0 4v2"></path><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path></svg>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Eficiencia</h3>
+                    </div>
+
+                    <div class="flex flex-col items-center">
+                        <svg class="w-16 h-16 text-blue-600 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Seguridad y Protección Ambiental</h3>
+                    </div>
+
+                    <div class="flex flex-col items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-16 h-16 text-blue-600 mb-4">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M10.05 4.575a1.575 1.575 0 1 0-3.15 0v3m3.15-3v-1.5a1.575 1.575 0 0 1 3.15 0v1.5m-3.15 0 .075 5.925m3.075.75V4.575m0 0a1.575 1.575 0 0 1 3.15 0V15M6.9 7.575a1.575 1.575 0 1 0-3.15 0v8.175a6.75 6.75 0 0 0 6.75 6.75h2.018a5.25 5.25 0 0 0 3.712-1.538l1.732-1.732a5.25 5.25 0 0 0 1.538-3.712l.003-2.024a.668.668 0 0 1 .198-.471 1.575 1.575 0 1 0-2.228-2.228 3.818 3.818 0 0 0-1.12 2.687M6.9 7.575V12m6.27 4.318A4.49 4.49 0 0 1 16.35 15m.002 0h-.002" />
+                        </svg>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Ética profesional</h3>
+                    </div>
+
+                    
+
+                    <div class="flex flex-col items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-16 h-16 text-blue-600 mb-4">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v17.25m0 0c-1.472 0-2.882.265-4.185.75M12 20.25c1.472 0 2.882.265 4.185.75M18.75 4.97A48.416 48.416 0 0 0 12 4.5c-2.291 0-4.545.16-6.75.47m13.5 0c1.01.143 2.01.317 3 .52m-3-.52 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.988 5.988 0 0 1-2.031.352 5.988 5.988 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L18.75 4.971Zm-16.5.52c.99-.203 1.99-.377 3-.52m0 0 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.989 5.989 0 0 1-2.031.352 5.989 5.989 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L5.25 4.971Z" />
+                        </svg>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Honestidad</h3>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-blue-800 text-white">
+            <div class="container mx-auto px-6 py-20 text-center">
+                <h2 class="text-4xl font-bold mb-4">¿Listo para optimizar o desarrollar tu próximo proyecto?</h2>
+                <p class="text-xl mb-8">Hablemos de cómo nuestra experiencia puede beneficiar tus operaciones.</p>
+                <a href="contacto.html" class="bg-white text-blue-800 font-bold py-3 px-8 rounded-lg hover:bg-gray-200">Contáctanos</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 FRAYSA. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        let lastScrollTop = 0;
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', function() {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            if (scrollTop > lastScrollTop) {
+                navbar.classList.add('navbar-hidden');
+            } else {
+                navbar.classList.remove('navbar-hidden');
+            }
+            lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+        });
+    </script>
+    
+    <script>
+        // Lógica para resaltar el enlace activo en el menú
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+            const navLinks = document.querySelectorAll('header .hidden.md\\:flex a');
+
+            navLinks.forEach(link => {
+                const linkPage = link.getAttribute('href').split('/').pop();
+                
+                // Si el enlace corresponde a la página actual
+                if (linkPage === currentPage) {
+                    link.classList.add('text-blue-900', 'font-bold'); // Añade estilos de "activo"
+                    link.classList.remove('text-gray-600', 'hover:text-blue-800'); // Quita estilos por defecto
+                }
+            });
+        });
+    </script>
+</body>
+</html>
